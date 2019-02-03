@@ -1,1 +1,1 @@
-Example secret header file
+[Example secret header file](ExampleSecretHeader)
